@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🐍 Snake Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-wrapper">
+    <header class="game-header">
+      <h1>🐍 Snake</h1>
+      <div class="scoreboard">
+        <div class="score-box">
+          <span class="label">Pontos</span>
+          <span id="score">0</span>
+        </div>
+        <div class="score-box">
+          <span class="label">Recorde</span>
+          <span id="highScore">0</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="board-container">
+      <canvas id="board" width="400" height="400"></canvas>
+
+      <div class="overlay" id="overlay">
+        <div class="overlay-content">
+          <h2 id="overlayTitle">Pronto para jogar?</h2>
+          <p id="overlayText">Use as setas ou W A S D para mover.</p>
+          <button id="startBtn" class="btn">Iniciar</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="btn ghost" id="pauseBtn" disabled>Pausar</button>
+      <div class="speed">
+        <label for="speedRange">Velocidade</label>
+        <input type="range" id="speedRange" min="1" max="10" value="5" />
+      </div>
+    </div>
+
+    <p class="hint">Setas / W A S D para mover · Espaço para pausar</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
